@@ -1,0 +1,802 @@
+[
+  {
+    "idx": 1,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el capitán de los Sombrero de Paja?",
+    "opciones": ["Zoro","Sanji","Monkey D. Luffy","Nami"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 2,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el espadachín de la tripulación de Luffy?",
+    "opciones": ["Brook","Zoro","Killer","Mihawk"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 3,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es el sueño de Luffy?",
+    "opciones": ["Ser Almirante","Ser el Rey de los Piratas","Encontrar todas las frutas","Dominar el Haki"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 4,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal acompaña a Tony Tony Chopper?",
+    "opciones": ["Es un reno","Es un mapache","Es un perro","Es un gato"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 5,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién cocina en la tripulación?",
+    "opciones": ["Nami","Usopp","Sanji","Franky"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 6,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la organización a la que pertenecía Nico Robin?",
+    "opciones": ["Revolucionarios","Baroque Works","CP9","Cipher Pol 0"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 7,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el hermano de Luffy que muere en Marineford?",
+    "opciones": ["Sabo","Ace","Shanks","Dragon"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 8,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el nombre del barco que reemplaza al Going Merry?",
+    "opciones": ["Sunny Go","Thousand Sunny","Red Force","Moby Dick"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 9,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Doflamingo en Dressrosa?",
+    "opciones": ["Luffy","Law","Zoro","Sabo"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 10,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué fruta del diablo posee Brook?",
+    "opciones": ["Yomi Yomi no Mi","Revive Revive","Suke Suke no Mi","Uo Uo no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 11,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota finalmente a Kaido en Wano?",
+    "opciones": ["Zoro","Law","Monkey D. Luffy","Kid"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 12,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica de Zoro con nueve espadas?",
+    "opciones": ["Santoryu","Ashura","Rengoku","Onigiri"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 13,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué miembro de los Supernovas se alía con Luffy en Wano?",
+    "opciones": ["Killer","Hawkins","Law","Apoo"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 14,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué Akuma no Mi tiene Kaido?",
+    "opciones": ["Gomu Gomu","Uo Uo no Mi","Tori Tori no Mi","Hebi Hebi no Mi"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 15,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién ejecutó a Oden Kozuki en Wano?",
+    "opciones": ["Kaido y Orochi","Big Mom","Shogun Orochi","Akainu"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 16,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué apodo tiene Franky?",
+    "opciones": ["El Ciborg","El Francotirador","El Médico","El Esqueleto"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 17,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el navegante de la tripulación?",
+    "opciones": ["Robin","Nami","Brook","Jimbei"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 18,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es el sueño de Sanji?",
+    "opciones": ["Encontrar el All Blue","Ser el mejor espadachín","Derrotar a Kaido","Dominar el Haki"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 19,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la isla natal de Luffy?",
+    "opciones": ["Shells Town","Fushia","Ohara","Water 7"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 20,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta comió Luffy originalmente?",
+    "opciones": ["Gomu Gomu no Mi","Mera Mera no Mi","Ope Ope no Mi","Hito Hito no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 21,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el hermano jurado de Luffy y Ace?",
+    "opciones": ["Shanks","Dragon","Sabo","Koby"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 22,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué organización controla el gobierno mundial?",
+    "opciones": ["La Marina","Los Tenryuubito","Los Cinco Ancianos","Cipher Pol"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 23,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Crocodile en Alabasta?",
+    "opciones": ["Luffy","Zoro","Sanji","Smoker"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 24,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué poder otorga la fruta Ope Ope no Mi?",
+    "opciones": ["Controlar el tiempo","Crear una habitación quirúrgica","Clonar personas","Invocar armas"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 25,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién se convierte en Shichibukai tras derrotar a Crocodile?",
+    "opciones": ["Boa Hancock","Blackbeard","Buggy","Jinbe"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 26,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién asesina a Ace en Marineford?",
+    "opciones": ["Akainu","Aokiji","Kizaru","Barbanegra"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 27,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la isla natal de Nico Robin?",
+    "opciones": ["Water 7","Ohara","Baterilla","Sabaody"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 28,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica usa Luffy para inflar su cuerpo y ganar fuerza?",
+    "opciones": ["Gear Second","Gear Third","Gear Fourth","Gear Fifth"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 29,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué miembro de la tripulación se enfrenta a CP9 en Enies Lobby usando el 'Diable Jambe'?",
+    "opciones": ["Zoro","Sanji","Franky","Robin"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 30,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién mata a Donquixote Rosinante?",
+    "opciones": ["Doflamingo","Vergo","Kaido","Law"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 31,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué apodo recibe Usopp cuando se hace pasar por un héroe?",
+    "opciones": ["God Usopp","Sogeking","Sniper King","Captain Usopp"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 32,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el carpintero de los Sombrero de Paja?",
+    "opciones": ["Brook","Franky","Iceburg","Paulie"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 33,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la fruta de Buggy el Payaso?",
+    "opciones": ["Bara Bara no Mi","Gomu Gomu no Mi","Mera Mera no Mi","Baku Baku no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 34,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el líder de los Revolucionarios?",
+    "opciones": ["Dragon","Ivankov","Sabo","Kuma"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 35,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué isla es famosa por sus burbujas?",
+    "opciones": ["Water 7","Sabaody","Dressrosa","Jaya"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 36,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Katakuri en Whole Cake Island?",
+    "opciones": ["Sanji","Luffy","Jinbe","Law"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 37,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué hermano de Sanji lo maltrata en Germa 66?",
+    "opciones": ["Ichiji","Yonji","Niji","Reiju"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 38,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el 'Yonko' que gobernaba Whole Cake Island?",
+    "opciones": ["Kaido","Big Mom","Shanks","Barbanegra"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 39,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje se convierte en el 'Quinto Emperador' tras Whole Cake Island?",
+    "opciones": ["Zoro","Law","Monkey D. Luffy","Kid"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 40,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué tipo de haki permite ver el futuro?",
+    "opciones": ["Haki del Conquistador","Haki de Observación avanzado","Haki de Armadura","Ryuo"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 41,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué Shichibukai tenía la habilidad de manipular sombras?",
+    "opciones": ["Moria","Kuma","Doflamingo","Crocodile"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 42,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la madre de Luffy?",
+    "opciones": ["No ha sido revelada","Boa Hancock","Rouge","Kureha"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 43,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Kaido junto a Luffy en los primeros enfrentamientos en la azotea de Onigashima?",
+    "opciones": ["Kid y Law","Zoro y Sanji","Yamato y Momonosuke","Marco y Jinbe"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 44,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué miembro de CP0 aparece en Wano interfiriendo en la pelea final?",
+    "opciones": ["Rob Lucci","Guernica","Stussy","Kaku"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 45,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el samurái que heredó la espada Enma de Oden?",
+    "opciones": ["Kawamatsu","Kin'emon","Zoro","Denjiro"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 46,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta comió Chopper?",
+    "opciones": ["Ushi Ushi no Mi","Hito Hito no Mi","Inu Inu no Mi","Sara Sara no Mi"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 47,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué músico se une a la tripulación en Thriller Bark?",
+    "opciones": ["Brook","Apoo","Laboon","Killer"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 48,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién era el médico de los Piratas de Barbanegra antes del salto temporal?",
+    "opciones": ["Doc Q","Chopper","Marco","Law"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 49,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta comió Ace?",
+    "opciones": ["Mera Mera no Mi","Magu Magu no Mi","Yami Yami no Mi","Gura Gura no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 50,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la isla donde vive Dr. Kureha?",
+    "opciones": ["Water 7","Drum","Ohara","Alabasta"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 51,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué poder tiene la fruta Ito Ito no Mi?",
+    "opciones": ["Controlar fuego","Crear hilos","Manipular arena","Controlar agua"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 52,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué comandante de Big Mom controla dulces y caramelos?",
+    "opciones": ["Katakuri","Cracker","Perospero","Daifuku"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 53,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el padre biológico de Yamato?",
+    "opciones": ["Kaido","Oden","Whitebeard","Shanks"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 54,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué Supernova usa muñecos de paja como técnica?",
+    "opciones": ["Kid","Hawkins","Bonney","Apoo"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 55,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué fruta del diablo le permite a Law cortar y reubicar cosas sin dañarlas?",
+    "opciones": ["Ope Ope no Mi","Soru Soru no Mi","Kage Kage no Mi","Nikyu Nikyu no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 56,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién mata a Yasuie en Wano?",
+    "opciones": ["Orochi","Kaido","King","Queen"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 57,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica de Kaido que cubre Onigashima de fuego?",
+    "opciones": ["Boro Breath","Flame Clouds","Ryuo Dragon","Inferno Breath"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 58,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué comandante de Kaido puede transformarse en un pteranodonte?",
+    "opciones": ["King","Jack","Queen","Page One"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 59,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica de Luffy se conoce como Gear Fifth?",
+    "opciones": ["Boundman","Snakeman","Nika","Red Roc"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 60,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién le entrega la carta de 'vida o muerte' a Luffy en Whole Cake?",
+    "opciones": ["Reiju","Pudding","Sanji","Big Mom"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 61,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el primer nakama que se unió a Luffy?",
+    "opciones": ["Sanji","Zoro","Nami","Usopp"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 62,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal es Laboon?",
+    "opciones": ["Un elefante","Una ballena","Un tiburón","Un león marino"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 63,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la madre adoptiva de Nami?",
+    "opciones": ["Nojiko","Bell-mère","Olvia","Kokoro"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 64,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué apodo tiene Shanks?",
+    "opciones": ["El Pelirrojo","El León Rojo","El Caballero Rojo","El Dragón Rojo"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 65,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta comió Robin?",
+    "opciones": ["Hana Hana no Mi","Mero Mero no Mi","Soru Soru no Mi","Nika Nika no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 66,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué miembro de la tripulación puede usar el ataque 'Santoryu'?",
+    "opciones": ["Zoro","Sanji","Brook","Law"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 67,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué pirata fue conocido como el 'Rey de los Piratas'?",
+    "opciones": ["Rocks D. Xebec","Gol D. Roger","Edward Newgate","Monkey D. Dragon"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 68,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué comandante de Kaido tiene una Zoan de mamut?",
+    "opciones": ["Jack","King","Queen","Drake"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 69,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje controla almas con la Soru Soru no Mi?",
+    "opciones": ["Big Mom","Brook","Perona","Pudding"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 70,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué emperador derrota Barbanegra para quedarse con su fruta?",
+    "opciones": ["Shirohige","Shanks","Kaido","Big Mom"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 71,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué miembro de CP9 tenía la habilidad de la fruta Neko Neko, modelo leopardo?",
+    "opciones": ["Blueno","Jabura","Rob Lucci","Kaku"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 72,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el espadachín de Wano que se convierte en aliado de Luffy?",
+    "opciones": ["Kin'emon","Denjiro","Kawamatsu","Raizo"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 73,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica de Sanji usa fuego en sus piernas?",
+    "opciones": ["Asura","Diable Jambe","Red Hawk","Hell Memories"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 74,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje engañó a Kaido haciéndose pasar por Oden?",
+    "opciones": ["Kanjuro","Higurashi","Orochi","Denjiro"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 75,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué miembro de los Sombrero de Paja usa el ataque 'Clutch'?",
+    "opciones": ["Nami","Robin","Franky","Jinbe"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 76,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la isla natal de Sanji?",
+    "opciones": ["North Blue","East Blue","West Blue","South Blue"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 77,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal acompaña a Pell en Alabasta?",
+    "opciones": ["Halcón","Caballo","Perro","Águila"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 78,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la princesa de Alabasta?",
+    "opciones": ["Rebecca","Shirahoshi","Vivi","Hiyori"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 79,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué pez gigante acompaña a los Piratas del Sol?",
+    "opciones": ["Meegalo","Laboon","Surume","Neptuno"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 80,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta del diablo comió Enel?",
+    "opciones": ["Goro Goro no Mi","Pika Pika no Mi","Hie Hie no Mi","Magu Magu no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 81,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué arma legendaria heredó Usopp en Dressrosa?",
+    "opciones": ["Kabuto","Pop Green","Clima Tact","Black Kabuto"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 82,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la madre de Luffy?",
+    "opciones": ["No revelada","Rouge","Olvia","Bellemere"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 83,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué Shichibukai era conocido como 'Tirano'? ",
+    "opciones": ["Kuma","Moria","Doflamingo","Crocodile"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 84,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje puede transformarse en dinosaurio Spinosaurus?",
+    "opciones": ["X Drake","Page One","King","Queen"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 85,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el padre de Yamato?",
+    "opciones": ["Oden","Kaido","Shanks","Dragon"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 86,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica de Luffy que derrota a Kaido?",
+    "opciones": ["Red Roc","Bajrang Gun","King Kong Gun","Gomu Gomu Storm"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 87,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje revela que la Gomu Gomu en realidad es otra fruta?",
+    "opciones": ["Kaido","Who’s Who","Big Mom","Zunesha"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 88,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la verdadera fruta de Luffy?",
+    "opciones": ["Gomu Gomu no Mi","Nika Nika no Mi","Hito Hito no Mi, modelo Nika","Mythical Zoan del Sol"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 89,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Big Mom en Wano?",
+    "opciones": ["Kid y Law","Luffy","Zoro y Sanji","Kaido"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 90,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje de Wano es el verdadero Shogun legítimo?",
+    "opciones": ["Hiyori","Momonosuke","Denjiro","Kin'emon"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 91,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal representa a Tony Tony Chopper en la bandera de los Mugiwara?",
+    "opciones": ["Mapache","Reno","Perro","Cabra"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 92,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el primer villano serio al que Luffy derrotó en East Blue?",
+    "opciones": ["Buggy","Kuro","Arlong","Don Krieg"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 93,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta comió Alvida tras su regreso?",
+    "opciones": ["Sube Sube no Mi","Bara Bara no Mi","Mero Mero no Mi","Gomu Gomu no Mi"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 94,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el abuelo de Luffy?",
+    "opciones": ["Dragon","Roger","Garp","Rayleigh"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 95,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién se une en Enies Lobby oficialmente a la tripulación?",
+    "opciones": ["Robin","Franky","Brook","Jinbe"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 96,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica de Luffy usa aire para inflar sus músculos?",
+    "opciones": ["Gear Third","Gear Second","Gear Fourth","Gear Fifth"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 97,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el rey de los Piratas al inicio de la historia?",
+    "opciones": ["Gol D. Roger","Shanks","Rocks","Barbanegra"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 98,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje ayuda a Luffy en Impel Down con su habilidad hormonal?",
+    "opciones": ["Bon Clay","Ivankov","Crocodile","Magellan"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 99,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué tripulante puede invocar un 'Soul King Concert'?",
+    "opciones": ["Brook","Franky","Sanji","Zoro"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 100,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el antiguo portador de la fruta Gura Gura no Mi?",
+    "opciones": ["Barbanegra","Shirohige","Kaido","Roger"],
+    "indice_correcto": 1
+  }
+]

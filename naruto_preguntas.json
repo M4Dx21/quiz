@@ -1,0 +1,1302 @@
+[
+  {
+    "idx": 0,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el sueño de Naruto Uzumaki?",
+    "opciones": [
+      "Ser el ninja más fuerte",
+      "Ser Hokage",
+      "Encontrar a su familia",
+      "Ser ANBU"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 1,
+    "score": 0,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el maestro del Equipo 7 al inicio?",
+    "opciones": [
+      "Might Guy",
+      "Asuma Sarutobi",
+      "Kakashi Hatake",
+      "Kurenai Yuhi"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 2,
+    "score": 5,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la bestia sellada dentro de Naruto?",
+    "opciones": [
+      "Gyūki",
+      "Shukaku",
+      "Kurama",
+      "Matatabi"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 3,
+    "score": 0,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el apellido de Sasuke?",
+    "opciones": [
+      "Uzumaki",
+      "Uchiha",
+      "Hyūga",
+      "Sarutobi"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 4,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica oculta usa Rock Lee en los Exámenes Chūnin contra Gaara?",
+    "opciones": [
+      "Chidori",
+      "Loto inverso",
+      "Rasengan",
+      "Apertura de las ocho puertas"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 5,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién crea el Rasengan?",
+    "opciones": [
+      "Jiraiya",
+      "Minato Namikaze",
+      "Hashirama Senju",
+      "Tobirama Senju"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 6,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el maestro de Naruto durante su entrenamiento fuera de la aldea antes de Shippuden?",
+    "opciones": [
+      "Orochimaru",
+      "Jiraiya",
+      "Tsunade",
+      "Kakashi"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 7,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué equipo pertenece a Shikamaru Nara?",
+    "opciones": [
+      "Equipo 8",
+      "Equipo 10",
+      "Equipo 7",
+      "Equipo Gai"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 8,
+    "score": 4,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál es el kekkei genkai del clan Uchiha?",
+    "opciones": [
+      "Byakugan",
+      "Sharingan",
+      "Jōgan",
+      "Tenseigan"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 9,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el Quinto Hokage?",
+    "opciones": [
+      "Tsunade",
+      "Kakashi",
+      "Hiruzen",
+      "Minato"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 10,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal invoca Naruto con contrato?",
+    "opciones": [
+      "Serpientes",
+      "Babosas",
+      "Perros",
+      "Sapos"
+    ],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 11,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el hermano mayor de Sasuke?",
+    "opciones": [
+      "Madara",
+      "Itachi",
+      "Shisui",
+      "Obito"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 12,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién es el líder de Akatsuki?",
+    "opciones": [
+      "Obito",
+      "Pain",
+      "Itachi",
+      "Kisame"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 13,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es el apellido de Hinata?",
+    "opciones": [
+      "Haruno",
+      "Uchiha",
+      "Hyūga",
+      "Yamanaka"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 14,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué prueba final impone Kakashi al Equipo 7 en la primera misión de entrenamiento?",
+    "opciones": [
+      "Capturar un gato",
+      "Escalar un árbol",
+      "Robar campanas",
+      "Proteger a un comerciante"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 15,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién mata al Tercer Hokage, Hiruzen Sarutobi?",
+    "opciones": [
+      "Shiki Fūjin",
+      "Itachi",
+      "Pain",
+      "Orochimaru"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 16,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es el nombre real de Tobi?",
+    "opciones": [
+      "Madara Uchiha",
+      "Obito Uchiha",
+      "Zetsu",
+      "Kabuto Yakushi"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 17,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué técnica de sello usa Minato para sellar a Kurama en Naruto?",
+    "opciones": [
+      "Sello Maldito",
+      "Reencarnación del Mundo Impuro",
+      "Sello de los Ocho Trigramas",
+      "Sello de los Cinco Elementos"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 18,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Quién es Jinchūriki del Una Cola?",
+    "opciones": [
+      "Yugito Nii",
+      "Gaara",
+      "Killer Bee",
+      "Fū"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 19,
+    "score": 4,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué ojo posee Kakashi además de su ojo normal?",
+    "opciones": [
+      "Byakugan",
+      "Rinnegan",
+      "Sharingan",
+      "Jōgan"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 20,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el pueblo natal de Naruto?",
+    "opciones": [
+      "Sunagakure",
+      "Kirigakure",
+      "Konohagakure",
+      "Iwagakure"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 21,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es la madre de Naruto?",
+    "opciones": [
+      "Kushina",
+      "Mikoto",
+      "Karin",
+      "Mei Terumī"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 22,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el padre de Naruto?",
+    "opciones": [
+      "Hiashi",
+      "Minato",
+      "Jiraiya",
+      "Fugaku"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 23,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué arma usa Temari principalmente?",
+    "opciones": [
+      "Kama doble",
+      "Abanico",
+      "Bastón",
+      "Espada"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 24,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es el nombre del clan de Shino?",
+    "opciones": [
+      "Akimichi",
+      "Inuzuka",
+      "Aburame",
+      "Nara"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 25,
+    "score": 4,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica de Kakashi que usa contra Zabuza?",
+    "opciones": [
+      "Rasengan",
+      "Chidori",
+      "Amaterasu",
+      "Byakugō"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 26,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién entrenó a Sakura para convertirse en médica ninja?",
+    "opciones": [
+      "Kurenai",
+      "Tsunade",
+      "Shizune",
+      "Anko"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 27,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué cola tiene la bestia de Killer Bee?",
+    "opciones": [
+      "Ocho Colas",
+      "Siete Colas",
+      "Cinco Colas",
+      "Cuatro Colas"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 28,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el modo especial que Naruto aprende con los sapos?",
+    "opciones": [
+      "Modo Sabio",
+      "Modo Besta",
+      "Modo de Agua",
+      "Modo Susanoo"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 29,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Qué es el Susanoo?",
+    "opciones": [
+      "Una invocación de sapo",
+      "Una técnica médica",
+      "Una armadura espiritual",
+      "Una técnica de sellado"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 30,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el mejor amigo de Naruto en la Academia?",
+    "opciones": [
+      "Kiba",
+      "Shikamaru",
+      "Choji",
+      "Sasuke"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 31,
+    "score": 6,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el zorro de nueve colas?",
+    "opciones": [
+      "Kurama",
+      "Kokuō",
+      "Isobu",
+      "Chōmei"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 32,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Qué es el Byakugan?",
+    "opciones": [
+      "Una técnica de viento",
+      "Un dōjutsu",
+      "Un genjutsu",
+      "Una invocación"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 33,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Pain?",
+    "opciones": [
+      "Kakashi",
+      "Naruto",
+      "Sasuke",
+      "Tsunade"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 34,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el nombre de la organización criminal principal?",
+    "opciones": [
+      "Siete Espadachines",
+      "Akatsuki",
+      "Raíz",
+      "ANBU"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 35,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién revive a muchas personas de Konoha después del ataque de Pain?",
+    "opciones": [
+      "Kakashi",
+      "Nagato",
+      "Tsunade",
+      "Naruto"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 36,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el país donde está Konoha?",
+    "opciones": [
+      "País del Fuego",
+      "País del Viento",
+      "País del Agua",
+      "País de la Tierra"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 37,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quein es el ninja que copia?",
+    "opciones": [
+      "Kakashi Hatake",
+      "Orochimaru",
+      "Sakura Haruno",
+      "Might Guy"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 38,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién es el hermano de Bee que es Raikage?",
+    "opciones": [
+      "A",
+      "B",
+      "C",
+      "Darui"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 39,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal acompaña a Kiba Inuzuka?",
+    "opciones": [
+      "Un cuervo",
+      "Un perro llamado Akamaru",
+      "Un gato",
+      "Una serpiente"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 40,
+    "score": 6,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica usa Itachi para atrapar a sus enemigos en un mundo ilusorio?",
+    "opciones": [
+      "Tsukuyomi",
+      "Izanagi",
+      "Kotoamatsukami",
+      "Izanami"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 41,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el fundador de Konohagakure junto a Madara?",
+    "opciones": [
+      "Tobirama",
+      "Hashirama",
+      "Hiruzen",
+      "Minato"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 42,
+    "score": 0,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál es el nombre del arma de Asuma?",
+    "opciones": [
+      "Kunai volador",
+      "Espadas chakra",
+      "Trinchantes de chakra",
+      "Guadañas gemelas"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 43,
+    "score": 6,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién controla marionetas en Sunagakure y es miembro de Akatsuki?",
+    "opciones": [
+      "Deidara",
+      "Sasori",
+      "Hidan",
+      "Kakuzu"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 44,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué explota Deidara en su arte?",
+    "opciones": [
+      "Agua",
+      "Arcilla con chakra",
+      "Papel explosivo",
+      "Fuego"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 45,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Quién es la líder de Amegakure junto a Nagato?",
+    "opciones": [
+      "Tsunade",
+      "Konan",
+      "Mei Terumī",
+      "Karin"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 46,
+    "score": 4,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué bestia tiene Gaara sellada al inicio de Shippuden?",
+    "opciones": [
+      "Shukaku",
+      "Kurama",
+      "Gyūki",
+      "Sin bestia"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 47,
+    "score": 4,
+    "dificultad": "facil",
+    "pregunta": "¿Quién extrae a Shukaku de Gaara?",
+    "opciones": [
+      "Orochimaru",
+      "Akatsuki",
+      "ANBU",
+      "Raíz"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 48,
+    "score": 7,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el modo de Naruto cuando se sincroniza con Kurama?",
+    "opciones": [
+      "Modo Chakra del Nueve Colas",
+      "Modo Susanoo",
+      "Modo Byakugan",
+      "Modo Kamui"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 49,
+    "score": 8,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién es el portador original del Rinnegan?",
+    "opciones": [
+      "Hagoromo Ōtsutsuki",
+      "Hamura Ōtsutsuki",
+      "Indra Ōtsutsuki",
+      "Ashura Ōtsutsuki"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 50,
+    "score": 5,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué es Kamui?",
+    "opciones": [
+      "Un genjutsu de",
+      "Una técnica de espacio-tiempo",
+      "Un sello de Orochimaru",
+      "Una habilidad del Byakugan"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 51,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Quién mata a Jiraiya?",
+    "opciones": [
+      "Orochimaru",
+      "Pain",
+      "Itachi",
+      "Kisame"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 52,
+    "score": 0,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el nombre del clan de Ino?",
+    "opciones": [
+      "Nara",
+      "Yamanaka",
+      "Akimichi",
+      "Sarutobi"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 53,
+    "score": 11,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica combinan Naruto y Sasuke contra Madara?",
+    "opciones": [
+      "Rasengan + Chidori",
+      "RasenShuriken y Flecha del Susanoo",
+      "Rasengan gigante y Sharingan",
+      "Hiraishin y Kamui"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 54,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el Quinto Kazekage?",
+    "opciones": [
+      "Rasa",
+      "Gaara",
+      "Yondaime Kazekage",
+      "Baki"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 55,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué marca distintiva lleva Kakashi en su rostro?",
+    "opciones": [
+      "Una cicatriz vertical en el ojo izquierdo",
+      "Un tatuaje ANBU en la frente",
+      "Un pendiente en la oreja",
+      "Una venda en la mejilla"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 56,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la técnica final de Naruto que usa forma shuriken?",
+    "opciones": [
+      "Rasengan gigante",
+      "RasenShuriken",
+      "Rasenshurai",
+      "Rasenbō"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 57,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el líder original de los Siete Espadachines de la Niebla?",
+    "opciones": [
+      "Zabuza Momochi",
+      "Kisame Hoshigaki",
+      "Mangetsu Hōzuki",
+      "Chōjūrō"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 58,
+    "score": 3,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal invoca Tsunade?",
+    "opciones": [
+      "Serpiente Manda",
+      "Perro Pakkun",
+      "Babosa Katsuyu",
+      "Sapo Gamabunta"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 59,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál es el nombre verdadero de Pain?",
+    "opciones": [
+      "Yahiko",
+      "Nagato",
+      "Konan",
+      "Hanzo"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 60,
+    "score": 5,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién resucita a los Kage con el Edo Tensei durante la Cuarta Guerra Ninja?",
+    "opciones": [
+      "Kabuto Yakushi",
+      "Orochimaru",
+      "Zetsu Negro",
+      "Madara"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 61,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la técnica de sellado de los Uzumaki muy resistente?",
+    "opciones": [
+      "Sello Diamante",
+      "Sello de los Cuatro Símbolos",
+      "Sello Adamantino de la Fuerza de un Cien",
+      "Sello de las Cinco Naturalezas"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 62,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué es el Kotoamatsukami?",
+    "opciones": [
+      "Un ninjutsu médico",
+      "Un genjutsu",
+      "Una invocación de serpientes",
+      "Una técnica del Byakugan"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 63,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es la madre de Sasuke?",
+    "opciones": [
+      "Mikoto",
+      "Kushina",
+      "Karin",
+      "Rin"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 64,
+    "score": 1,
+    "dificultad": "facil",
+    "pregunta": "¿Qué equipo forma la tríada Ino-Shika-Chō?",
+    "opciones": [
+      "Ino, Shikamaru y Choji",
+      "Ino, Kiba y Shino",
+      "Sakura, Ino y Tenten",
+      "Neji, Lee y Tenten"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 65,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién era el amigo cercano de Itachi?",
+    "opciones": [
+      "Shisui Uchiha",
+      "Fugaku Uchiha",
+      "Obito Uchiha",
+      "Izuna Uchiha"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 66,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal representa el contrato de Orochimaru?",
+    "opciones": [
+      "Sapos",
+      "Serpientes",
+      "Perros",
+      "Babosas"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 67,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Quién usa el Hiraishin?",
+    "opciones": [
+      "Tobirama y Minato",
+      "Tobirama y Naruto",
+      "Naruto y Minato",
+      "Kakashi y Obito"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 68,
+    "score": 7,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica que revive a los muertos usada por Nagato?",
+    "opciones": [
+      "Izanagi",
+      "Rinne Tensei",
+      "Impure World Reincarnation",
+      "Izanami"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 69,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Qué bestia tiene Yugito Nii?",
+    "opciones": [
+      "Tres Colas",
+      "Dos Colas",
+      "Cuatro Colas",
+      "Cinco Colas"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 70,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el nombre del padre de Gaara?",
+    "opciones": [
+      "Tercer Kazekage",
+      "Rasa",
+      "Baki",
+      "Chiyo"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 71,
+    "score": 4,
+    "dificultad": "facil",
+    "pregunta": "¿Quién derrota definitivamente a Kaguya Ōtsutsuki?",
+    "opciones": [
+      "Naruto y Sasuke",
+      "Naruto",
+      "Sasuke",
+      "Hagoromo"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 72,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué máscara usa ANBU?",
+    "opciones": [
+      "De zorro",
+      "De animal estilizado",
+      "De calavera",
+      "De pájaro estilizado"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 73,
+    "score": 4,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué miembro de Akatsuki es inmortal por un ritual?",
+    "opciones": [
+      "Kakuzu",
+      "Hidan",
+      "Sasori",
+      "Zetsu"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 74,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el Jinchūriki del Tres Colas en Shippuden?",
+    "opciones": [
+      "Rin Nohara",
+      "Yagura Karatachi",
+      "Utakata",
+      "Fū"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 75,
+    "score": 0,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica usa Shikamaru para inmovilizar?",
+    "opciones": [
+      " Jutsu de Sombra Paralizante",
+      "Técnica de Imitación de Sombras",
+      "Jutsu de Sombra Estrangulante",
+      "Técnica de la Red de Sombra"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 76,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la espada de Zabuza?",
+    "opciones": [
+      "Samehada",
+      "Kubikiribōchō",
+      "Nuibari",
+      "Kabutowari"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 77,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién era el segundo aspirante a cuarto hokage?",
+    "opciones": [
+      "Minato",
+      "Tsunade",
+      "Kakashi",
+      "Orochimaru"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 78,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué ocupa Naruto al inicio para crear clones?",
+    "opciones": [
+      "Kage Bunshin no Jutsu",
+      "Bunshin no Jutsu",
+      "Mokuton Bunshin",
+      "Tajuu Kage Bunshin no Jutsu"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 79,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el nombre de la técnica de Gaara que aplasta con arena?",
+    "opciones": [
+      "Cúpula de Arena",
+      "Prisión de Arena",
+      "Sepultura del Desierto",
+      "Ola de Arena"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 80,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué ninja usa marionetas junto a Kankurō en la Cuarta Guerra?",
+    "opciones": [
+      "Chiyo",
+      "Sasori reanimado",
+      "Hanabi",
+      "Omoi"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 81,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el maestro de Minato?",
+    "opciones": [
+      "Hiruzen",
+      "Jiraiya",
+      "Orochimaru",
+      "Tsunade"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 82,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué elemento domina principalmente Kakashi?",
+    "opciones": [
+      "Viento",
+      "Rayo",
+      "Agua",
+      "Fuego"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 83,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el lugar sagrado de los sapos?",
+    "opciones": [
+      "Monte Myōboku",
+      "Cueva Ryūchi",
+      "Bosque Shikkotsu",
+      "Monte Byaku"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 84,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal invoca Jiraiya?",
+    "opciones": [
+      "Serpiente",
+      "Sapo",
+      "Babosa",
+      "Perro"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 85,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el líder de Raíz?",
+    "opciones": [
+      "Hiruzen",
+      "Danzō",
+      "Asuma",
+      "Koharu"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 86,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué hace el Mangekyō Sharingan al despertarse?",
+    "opciones": [
+      "Otorga técnicas únicas al usuario",
+      "Se transforma a rinnegan",
+      "Aumenta el chakra",
+      "Invoca Susanoo automáticamente"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 87,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el hermano menor de Neji?",
+    "opciones": [
+      "No tiene",
+      "Hinata",
+      "Hanabi",
+      "Hiashi"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 88,
+    "score": 3,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué ninja usa el jutsu de arena de hierro?",
+    "opciones": [
+      "Tercer Kazekage",
+      "Cuarto kazekage",
+      "Segundo kazekage",
+      "Quinto kazekage"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 89,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cuántas colas tiene Son Gokū?",
+    "opciones": [
+      "Tres",
+      "Cuatro",
+      "Cinco",
+      "Seis"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 90,
+    "score": 5,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién roba el Rinnegan de Nagato tras su muerte?",
+    "opciones": [
+      "Kabuto",
+      "Obito",
+      "Madara",
+      "Zetsu Negro"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 91,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué técnica usa Tenten principalmente?",
+    "opciones": [
+      "Taijutsu y pergaminos",
+      "Armas y pergaminos",
+      "Genjutsu y ninjutsu",
+      "Ninjutsu de fuego"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 92,
+    "score": 2,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el modo médico de Tsunade que libera el sello de su frente?",
+    "opciones": [
+      "Sello Maldito",
+      "Sello Byakugō",
+      "Sello de Cinco Elementos",
+      "Sello de curación"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 93,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué hace la técnica Izanagi?",
+    "opciones": [
+      "Convierte la realidad en ilusión por un instante",
+      "Resucita al usuario",
+      "Convierte al usuario en inmortal",
+      "Copia técnicas al instante"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 94,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Hidan?",
+    "opciones": [
+      "Kakashi",
+      "Shikamaru",
+      "Naruto",
+      "Yamato"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 95,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué bestia es Chōmei?",
+    "opciones": [
+      "Siete Colas",
+      "Cinco Colas",
+      "Seis Colas",
+      "Cuatro Colas"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 96,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el padre de Shikamaru?",
+    "opciones": [
+      "Shikaku",
+      "Choza",
+      "Inoichi",
+      "Asuma"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 97,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién cura a Kakashi tras perder su Sharingan en la guerra?",
+    "opciones": [
+      "Sakura",
+      "Tsunade",
+      "Shizune",
+      "Karin"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 98,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué es Samehada?",
+    "opciones": [
+      "Una técnica de agua",
+      "Una espada",
+      "Un jutsu médico",
+      "Una invocación"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 99,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el mentor de Orochimaru cuando era niño?",
+    "opciones": [
+      "Tobirama",
+      "Hiruzen",
+      "Jiraiya",
+      "Danzō"
+    ],
+    "indice_correcto": 1
+  }
+]

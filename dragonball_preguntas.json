@@ -1,0 +1,802 @@
+[
+  {
+    "idx": 1,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el protagonista principal de Dragon Ball?",
+    "opciones": ["Vegeta","Piccolo","Goku","Krillin"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 2,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llaman las esferas que invocan a Shenlong?",
+    "opciones": ["Esferas de poder","Esferas del dragón","Orbes místicos","Perlas mágicas"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 3,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el primer maestro de artes marciales de Goku?",
+    "opciones": ["Maestro Roshi","Kaiosama","Korin","Kami-sama"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 4,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué ataque característico aprendió Goku del Maestro Roshi?",
+    "opciones": ["Final Flash","Masenko","Kamehameha","Makankosappo"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 5,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el mejor amigo humano de Goku?",
+    "opciones": ["Krillin","Yamcha","Tenshinhan","Mr. Satan"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 6,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el hijo mayor de Goku?",
+    "opciones": ["Goten","Trunks","Gohan","Pan"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 7,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué raza pertenece Vegeta?",
+    "opciones": ["Terrícola","Namekiano","Saiyajin","Androide"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 8,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién se transforma por primera vez en Super Saiyajin en Namek?",
+    "opciones": ["Vegeta","Gohan","Goku","Trunks"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 9,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es la característica física de un Super Saiyajin?",
+    "opciones": ["Cabello rubio y ojos verdes","Cabello rojo","Aura azul","Cabello plateado"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 10,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el primer villano importante en Dragon Ball Z?",
+    "opciones": ["Cell","Raditz","Freezer","Nappa"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 11,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué objeto usan para revivir a los muertos?",
+    "opciones": ["Semillas Ermitaño","Esferas del dragón","Espada Z","Pendientes Potara"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 12,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el planeta natal de Goku?",
+    "opciones": ["Tierra","Vegeta","Namek","Kaioshin Kai"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 13,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el príncipe de los Saiyajins?",
+    "opciones": ["Trunks","Raditz","Vegeta","Bardock"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 14,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la esposa de Goku?",
+    "opciones": ["Milk","Bulma","Videl","Launch"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 15,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién creó las Esferas del dragón de la Tierra?",
+    "opciones": ["Kami-sama","Piccolo Daimao","Dende","Shenlong"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 16,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué personaje es conocido como el 'héroe de la Tierra' tras Cell?",
+    "opciones": ["Mr. Satan","Yamcha","Tien","Krillin"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 17,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién entrenó a Gohan cuando era niño?",
+    "opciones": ["Piccolo","Roshi","Kaiosama","Vegeta"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 18,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué fruta mágica restaura energía en Dragon Ball?",
+    "opciones": ["Semilla Ermitaño","Fruta del Árbol del Poder","Cápsulas mágicas","Fruta del Kaio"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 19,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el hijo menor de Goku?",
+    "opciones": ["Goten","Gohan","Trunks","Uub"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 20,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué animal acompaña siempre a Pilaf?",
+    "opciones": ["Un perro","Un dragón","Un gato","Un murciélago"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 21,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién fue el maestro que entrenó a Goku y Krillin juntos?",
+    "opciones": ["Kami-sama","Maestro Roshi","Kaiosama","Whis"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 22,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué personaje suele usar la nube voladora?",
+    "opciones": ["Krillin","Goku","Yamcha","Tien"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 23,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el androide que se sacrificó contra Cell?",
+    "opciones": ["A-16","A-17","A-18","A-19"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 24,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué transformación logra Gohan por primera vez en la saga de Cell?",
+    "opciones": ["Super Saiyajin 3","Super Saiyajin 2","Super Saiyajin Blue","Gran Saiyaman"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 25,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién derrota a Majin Buu definitivamente?",
+    "opciones": ["Vegeta","Gohan","Mr. Satan","Goku con Genkidama"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 26,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica permite a Goku aumentar su poder multiplicando su energía?",
+    "opciones": ["Kaioken","Genkidama","Final Flash","Makankosappo"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 27,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el hermano mayor de Vegeta?",
+    "opciones": ["Paragus","Tarble","Raditz","Turles"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 28,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué guerrero Z derrota a Nappa?",
+    "opciones": ["Goku","Vegeta","Piccolo","Krillin"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 29,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué objeto utilizan Goku y Vegeta para fusionarse?",
+    "opciones": ["Pendientes Potara","Danza Metamoru","Espada Z","Semilla Ermitaño"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 30,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién es el creador de los androides de la saga de Cell?",
+    "opciones": ["Dr. Wheelo","Dr. Gero","Dr. Brief","Dr. Myuu"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 31,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué planeta explota durante la pelea con Freezer?",
+    "opciones": ["Tierra","Vegeta","Namek","Kaioshin Kai"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 32,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la forma final de Majin Buu?",
+    "opciones": ["Buu Gordo","Super Buu","Kid Buu","Buu Malo"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 33,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué Saiyajin aparece del futuro para advertir de los androides?",
+    "opciones": ["Goten","Raditz","Trunks","Bardock"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 34,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién entrenó a Goku en el planeta del Kaiosama?",
+    "opciones": ["Whis","Roshi","Kaiosama del Norte","Kaioshin"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 35,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica de Piccolo perfora a Raditz y Goku?",
+    "opciones": ["Makankosappo","Masenko","Galick Gun","Dodoria Ray"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 36,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué forma de Goku logra superar a Majin Vegeta?",
+    "opciones": ["Super Saiyajin 2","Super Saiyajin 3","Super Saiyajin Blue","Ultra Instinto"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 37,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el primer enemigo derrotado con el Kamehameha de Goku niño?",
+    "opciones": ["Pilaf","Piccolo Daimao","Yamcha","Fire Mountain"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 38,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué fusión resulta de la danza Metamoru entre Goku y Vegeta?",
+    "opciones": ["Vegetto","Gogeta","Kefla","Gotrunks"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 39,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué dios entrenó a Goku para el Super Saiyajin Dios?",
+    "opciones": ["Whis","Bills","Kaioshin","Daishinkan"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 40,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Cell?",
+    "opciones": ["Goku","Vegeta","Gohan","Trunks"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 41,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el padre biológico de Goku?",
+    "opciones": ["Raditz","Bardock","Paragus","Vegeta"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 42,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el primer personaje en morir en Dragon Ball Z?",
+    "opciones": ["Krillin","Raditz","Piccolo","Yamcha"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 43,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué villano absorbe a los androides para volverse perfecto?",
+    "opciones": ["Cell","Majin Buu","Baby","Zamasu"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 44,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica es característica de Tenshinhan?",
+    "opciones": ["Dodompá","Makankosappo","Kienzan","Kikoho"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 45,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién entrena a Gohan para despertar su poder oculto antes de Buu?",
+    "opciones": ["Kaioshin Supremo","Piccolo","Goku","Kaiosama"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 46,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la espada mística usada por Gohan?",
+    "opciones": ["Espada Z","Espada Kaioshin","Espada de Trunks","Espada Suprema"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 47,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué villano de DBZ destruyó el planeta Vegeta?",
+    "opciones": ["Freezer","Beerus","Cooler","Cell"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 48,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica de Krillin consiste en un disco cortante?",
+    "opciones": ["Dodompá","Kamehameha","Kienzan","Renzoku Energy Dan"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 49,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué guerrero derrotó a Dabura en el Más Allá?",
+    "opciones": ["Vegeta","Majin Buu","Gohan","Goku"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 50,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el primer personaje en transformarse en Super Saiyajin 2?",
+    "opciones": ["Goku","Gohan","Vegeta","Trunks"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 51,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el creador de los androides en Dragon Ball GT?",
+    "opciones": ["Dr. Gero","Dr. Myuu","Dr. Wheelo","Dr. Brief"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 52,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica usa Vegeta para enfrentarse a Cell en su forma perfecta?",
+    "opciones": ["Final Shine","Galick Gun","Final Flash","Big Bang Attack"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 53,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el hermano de Freezer?",
+    "opciones": ["Cooler","Chilled","Frost","King Cold"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 54,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Baby en Dragon Ball GT?",
+    "opciones": ["Vegeta SSJ4","Goku SSJ4","Gohan","Trunks"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 55,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué transformación alcanza Goku en GT que combina el poder del Oozaru y el Saiyajin?",
+    "opciones": ["Super Saiyajin Dios","Super Saiyajin 4","Super Saiyajin Blue","Ultra Instinto"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 56,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién es el hijo de Vegeta y Bulma?",
+    "opciones": ["Gohan","Trunks","Tarble","Goten"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 57,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica de Goku reúne energía de todo el universo?",
+    "opciones": ["Kaioken","Genkidama Universal","Hakai","Ultra Instinto"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 58,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién fue el rival de Goku en la final del Torneo de las Artes Marciales cuando niño?",
+    "opciones": ["Yamcha","Tenshinhan","Jackie Chun","Krillin"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 59,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el villano que obliga a Goku a transformarse en Super Saiyajin Dios en Super?",
+    "opciones": ["Bills","Freezer","Zamasu","Jiren"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 60,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué guerrero del universo 11 se enfrentó a Goku en el Torneo del Poder?",
+    "opciones": ["Toppo","Dyspo","Jiren","Kale"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 61,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Omega Shenron en Dragon Ball GT?",
+    "opciones": ["Vegeta SSJ4","Goku SSJ4 con Genkidama Universal","Gogeta SSJ4","Pan"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 62,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué transformación logran Goku y Vegeta juntos al fusionarse con los Potara en Super?",
+    "opciones": ["Vegetto Blue","Gogeta Blue","Vegetto SSJ4","Kefla"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 63,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué Saiyajin del Universo 6 se transforma en un Super Saiyajin de energía descontrolada?",
+    "opciones": ["Cabba","Kale","Caulifla","Kefla"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 64,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica destructiva usan los dioses de la destrucción?",
+    "opciones": ["Genkidama","Makankosappo","Hakai","Kamehameha Divino"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 65,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué maestro entrena a Goku y Vegeta?",
+    "opciones": ["Kaioshin","Whis","Daishinkan","Shin"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 66,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Freezer en la película 'La Resurrección de F'?",
+    "opciones": ["Gohan","Vegeta","Goku","Bills"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 67,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje ayuda a Trunks del Futuro contra Black Goku?",
+    "opciones": ["Gohan","Vegeta","Mai","Pan"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 68,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la fusión de Zamasu y Black Goku?",
+    "opciones": ["Zamasu Fusión","Black Zamasu","Mortal Zamasu","Fused Zamasu"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 69,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje fue aprendiz de Kaioshin y luego enemigo en Super?",
+    "opciones": ["Cabba","Toppo","Zamasu","Hit"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 70,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el asesino legendario del Universo 6?",
+    "opciones": ["Frost","Cabba","Hit","Dyspo"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 71,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje logra el Ultra Instinto completo?",
+    "opciones": ["Goku","Vegeta","Jiren","Whis"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 72,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Jiren en el Torneo del Poder?",
+    "opciones": ["Vegeta","Goku con Freezer y 17","Toppo","Hit"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 73,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué guerrero es el último en quedar de pie en el Torneo del Poder?",
+    "opciones": ["Goku","N° 17","Vegeta","Freezer"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 74,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el padre de Broly en Dragon Ball Super?",
+    "opciones": ["Paragus","Bardock","Tarble","Shin"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 75,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué forma logra Vegeta que rivaliza con el Ultra Instinto?",
+    "opciones": ["SSJ Blue Full Power","SSJ Blue Evolution","Ultra Vegeta","Super Saiyajin 5"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 76,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué personaje se convierte en el dios de la destrucción del Universo 11?",
+    "opciones": ["Toppo","Jiren","Belmod","Dyspo"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 77,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién derrota a Moro en Dragon Ball Super?",
+    "opciones": ["Vegeta","Goku Ultra Instinto","Gohan","Jiren"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 78,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué villano aparece en la saga de Granola?",
+    "opciones": ["Gas","Heeter","Granola","Todos los anteriores"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 79,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica usa Goku para perfeccionar el Ultra Instinto?",
+    "opciones": ["Control de emociones","Kaioken multiplicado","Hakai","Big Bang Attack"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 80,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién fue el creador original de las Súper Esferas del dragón?",
+    "opciones": ["Kami-sama","Namekianos","Zalama","Daishinkan"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 81,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué dragón maligno representa la esfera de una estrella en GT?",
+    "opciones": ["Haze Shenron","Syn Shenron","Oceanus Shenron","Naturon Shenron"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 82,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama el dragón que representa la esfera de 7 estrellas en GT?",
+    "opciones": ["Syn Shenron","Naturon Shenron","Haze Shenron","Nuova Shenron"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 83,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué dragón controla el sol en GT?",
+    "opciones": ["Nuova Shenron","Eis Shenron","Syn Shenron","Haze Shenron"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 84,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Super 17 en Dragon Ball GT?",
+    "opciones": ["Goku SSJ4","Vegeta SSJ4","Gotenks","Pan"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 85,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién es el dragón más poderoso en GT?",
+    "opciones": ["Nuova Shenron","Eis Shenron","Omega Shenron","Naturon Shenron"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 86,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje logra por primera vez el Super Saiyajin Dios en Super?",
+    "opciones": ["Vegeta","Trunks","Goku","Gohan"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 87,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica utiliza Vegeta para derrotar a Toppo en el Torneo del Poder?",
+    "opciones": ["Final Flash","Final Explosion","Galick Gun","Big Bang Attack"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 88,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje puede usar el Hakai además de los dioses?",
+    "opciones": ["Goku","Vegeta","Freezer","Gohan"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 89,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Zamasu fusionado finalmente?",
+    "opciones": ["Goku y Vegeta","Trunks del Futuro","Bills","Vegetto Blue"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 90,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué transformación logra Broly en la película Dragon Ball Super: Broly?",
+    "opciones": ["Super Saiyajin Dios","Legendario Super Saiyajin","SSJ Blue","Ultra Instinto"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 91,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién fue el primer dios de la destrucción introducido en Dragon Ball Super?",
+    "opciones": ["Whis","Bills","Champa","Daishinkan"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 92,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje logra la forma Super Saiyajin Blue Evolution?",
+    "opciones": ["Vegeta","Goku","Trunks","Broly"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 93,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué guerrero del Universo 6 es el equivalente de Freezer?",
+    "opciones": ["Hit","Cabba","Frost","Champa"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 94,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién elimina a Kefla en el Torneo del Poder?",
+    "opciones": ["Jiren","Gohan","Goku","Vegeta"],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 95,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje inventó la técnica de la fusión mediante danza?",
+    "opciones": ["Metamoranos","Kaioshin","Whis","Kaiosama"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 96,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién derrota a Gas en la saga de Granola?",
+    "opciones": ["Vegeta","Granola","Goku","Freezer"],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 97,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje logra controlar el Ultra Instinto con emociones en la saga de Moro?",
+    "opciones": ["Gohan","Goku","Vegeta","Uub"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 98,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué guerrero del Universo 11 usaba velocidad extrema contra Goku?",
+    "opciones": ["Toppo","Dyspo","Jiren","Belmod"],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 99,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Quién salva a Goku en la saga de Moro con el poder del Gran Kaioshin?",
+    "opciones": ["Uub","Mr. Satan","Gohan","Piccolo"],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 100,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué personaje del Universo 7 pide el deseo final con las Súper Esferas del dragón?",
+    "opciones": ["Goku","Freezer","N° 17","Vegeta"],
+    "indice_correcto": 2
+  }
+]

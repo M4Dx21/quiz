@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="bg-overlay"></div>
+
+  <main class="container">
+    <img id="bg-image" src="assets/imagenes/fondo.jpg" alt="Fondo decorativo">
+    <header class="quiz-header">
+      <div class="welcome-wrap">
+        <h2 id="welcome" class="welcome"></h2>
+        <span id="current-difficulty" class="badge hidden"></span>
+      </div>
+
+      <div class="quiz-meta">
+        <!-- Controles de audio -->
+        <div class="audio-controls">
+          <button id="bgm-mute" class="btn ghost sm" aria-pressed="false">🔊</button>
+          <input id="bgm-volume" type="range" min="0" max="1" step="0.01" value="0.5" />
+        </div>
+
+        <div id="progress" class="progress-text"></div>
+      </div>
+    </header>
+    <!-- Pantalla de inicio -->
+    <section id="start-screen" class="card start-card">
+      <h1 class="title">Anime Quiz</h1>
+      <p class="subtitle">Pon tu nombre, elige el anime y ¡demuestra tu Nivel de poder👊!</p>
+
+      <div class="form-grid">
+        <div class="form-control">
+          <label for="player-name">Tu nombre</label>
+          <input id="player-name" type="text" placeholder="Ej: Alejandro" autocomplete="name" />
+          <small class="hint">Presiona Enter para comenzar</small>
+        </div>
+
+        <div class="form-control">
+          <label for="dataset-select">Elige anime</label>
+          <select id="dataset-select">
+            <option value="naruto" selected>Naruto</option>
+            <option value="onepiece">One Piece</option>
+            <option value="dragonball">Dragon Ball</option>
+            <option value="hxh">Hunter x Hunter</option>
+            <option value="aot">Shingeki no Kyojin</option>
+            <option value="fmab">Full Metal Alchemist Brotherhood</option>
+            <option value="jujutsu">Jujutsu Kaisen</option>
+            <option value="bnha">My Hero Academia</option>
+            <option value="kimetsu">Kimetsu no Yaiba</option>
+            <option value="sololeveling">Solo Leveling</option>
+            <option value="bleach">Bleach</option>
+            <option value="vinland">Vinland Saga</option>
+            <option value="haikyuu">Haikyuu</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="start-btn" class="btn primary">Comenzar</button>
+      <button id="history-btn" class="btn ghost">Ver historial</button>
+
+      <section id="history-container" class="card hidden">
+        <h3>Historial de puntuaciones</h3>
+        <ul id="start-history-list" class="history-list"></ul>
+        <button id="close-history" class="btn ghost">Cerrar</button>
+      </section>
+    </section>
+
+    <!-- Pantalla de juego -->
+    <section id="quiz-container" class="card quiz-card hidden">
+      <header class="quiz-header">
+        <div class="welcome-wrap">
+          <h2 id="welcome" class="welcome"></h2>
+          <!-- (Opcional) Muestra dificultad actual si la agregas desde JS -->
+          <span id="current-difficulty" class="badge hidden"></span>
+        </div>
+
+        <div class="quiz-meta">
+          <div id="timer" class="pill">⏳ <span id="time">5</span>s</div>
+          <div id="progress" class="progress-text"></div>
+        </div>
+      </header>
+
+      <div class="question-card">
+        <h3 id="question" class="question"></h3>
+        <div id="answers" class="answers-grid"></div>
+      </div>
+
+      <button id="next-btn" class="btn ghost hidden" disabled>Siguiente</button>
+
+      <section id="score-container" class="score-section hidden">
+        <h3 id="score" class="final-score"></h3>
+        <h4 class="history-title">Historial de puntuaciones</h4>
+        <ul id="score-history" class="history-list"></ul>
+        <button class="btn primary" onclick="location.reload()">Jugar de nuevo</button>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <span>Hecho con ❤️ para fans del anime</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

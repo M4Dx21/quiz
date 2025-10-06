@@ -1,0 +1,1302 @@
+[
+  {
+    "idx": 1,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es el objetivo principal de Gon al inicio de la historia?",
+    "opciones": [
+      "Hacerse rico",
+      "Encontrar a su padre",
+      "Ser presidente de la Asociación",
+      "Vengar a su maestro"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 2,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién se convierte en el mejor amigo de Gon?",
+    "opciones": [
+      "Leorio",
+      "Kurapika",
+      "Killua",
+      "Hanzo"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 3,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué arma utiliza principalmente Kurapika al combatir?",
+    "opciones": [
+      "Cadenas",
+      "Espada",
+      "Pistola",
+      "Arco"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 4,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la familia de asesinos de Killua?",
+    "opciones": [
+      "Kurta",
+      "Zoldyck",
+      "Ryodan",
+      "Netero"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 5,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cuál es la profesión a la que aspiran los protagonistas en el primer arco?",
+    "opciones": [
+      "Mercenarios",
+      "Cazadores",
+      "Soldados",
+      "Marineros"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 6,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué tipo de Nen principal desarrolla Killua?",
+    "opciones": [
+      "Refuerzo",
+      "Transformación",
+      "Emisión",
+      "Manipulación"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 7,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el examinador que corre al frente en la primera fase del examen?",
+    "opciones": [
+      "Satotz",
+      "Menchi",
+      "Buhara",
+      "Hanzo"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 8,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es la condición especial de Kurapika para usar la Cadena de Juicio?",
+    "opciones": [
+      "Sacrificar su ojo escarlata",
+      "Solo usarla en miembros de la Araña",
+      "Requiere luna llena",
+      "Debe sangrar primero"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 9,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué especialidad de Nen tiene Chrollo Lucilfer?",
+    "opciones": [
+      "Manipulación",
+      "Especialista",
+      "Emisión",
+      "Materialización"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 10,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué isla sirve como base del juego de entrenamiento creado por Ging?",
+    "opciones": [
+      "Heavens Arena",
+      "NGL",
+      "Greed Island",
+      "Meteor City"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 11,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál es el nombre del Hatsu de Hisoka que le permite propiedades elásticas y adhesivas?",
+    "opciones": [
+      "Texture Surprise",
+      "Bungee Gum",
+      "Elastic Love",
+      "Trick Rubber"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 12,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué restricción mortal toma Gon para alcanzar su poder contra Neferpitou?",
+    "opciones": [
+      "Promesa de no usar Nen por un año",
+      "Renunciar a ver a Killua",
+      "Sacrificar toda su potencialidad futura",
+      "Perder sus ojos escarlata"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 13,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué técnica usa Chrollo para robar habilidades de otros usuarios de Nen?",
+    "opciones": [
+      "Copy Bookmark",
+      "Skill Hunter",
+      "Ability Steal",
+      "Nen Robbery"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 14,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la Reina de las Hormigas Quimera que llega a NGL?",
+    "opciones": [
+      "Meruem",
+      "Zazan",
+      "Gyro",
+      "No se menciona su nombre explícito"
+    ],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 15,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál es la condición clave para que Kurapika active el Emperor Time?",
+    "opciones": [
+      "Entrar en estado Zetsu",
+      "Ojos escarlata activos",
+      "Estar atado con cadenas",
+      "Usar Gyo y Ren a la vez"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 16,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el patriarca de la familia Zoldyck?",
+    "opciones": [
+      "Illumi",
+      "Silva",
+      "Zeno",
+      "Kikyo"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 17,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿En donde entrenan Gon y Killua en combate y Nen?",
+    "opciones": [
+      "Heavens Arena",
+      "Yorknew Tower",
+      "NGL Spire",
+      "Zaban City"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 18,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué profesión declara Leorio querer ejercer?",
+    "opciones": [
+      "Cazador",
+      "Médico",
+      "Ingeniero",
+      "Profesor"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 19,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el presidente de la Asociación de Cazadores durante el examen de Gon?",
+    "opciones": [
+      "Pariston",
+      "Isaac",
+      "Cheadle",
+      "Beans"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 20,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué particularidad física distingue a Kurapika cuando se enoja?",
+    "opciones": [
+      "Cabello se vuelve blanco",
+      "Le cambia el color de los ojos",
+      "Pierde la voz",
+      "Crece su aura visible"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 21,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llaman las dos técnicas básicas que aprenden Gon y Killua para canalizar aura?",
+    "opciones": [
+      "Ko y Ken",
+      "Ten y Zetsu",
+      "Gyo y Shu",
+      "In y En"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 22,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué animal raro deben obtener Menchi y Buhara en la segunda prueba culinaria?",
+    "opciones": [
+      "Gran-tiburón flamígero",
+      "Cerdo de los pantanos",
+      "Huevos de la Montaña de los Mil Pies",
+      "Spider Eagle"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 23,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es la regla clave para “Accompany” y “Trace” en Greed Island?",
+    "opciones": [
+      "Solo funcionan fuera del mapa",
+      "Requieren cartas numeradas",
+      "Teleportar/seguir a jugadores objetivo",
+      "Se rompen al usarlas 3 veces"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 24,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué miembro de la Araña usa hilos como técnica principal?",
+    "opciones": [
+      "Feitan",
+      "Machi",
+      "Pakunoda",
+      "Shizuku"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 25,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el nombre del juego de cartas central en Greed Island?",
+    "opciones": [
+      "Card Master",
+      "Book of Spells",
+      "Gain & Keep",
+      "Slot & Spell"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 26,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál es el nombre del golpe final de Meruem que integra En y velocidad máxima?",
+    "opciones": [
+      "Photon Rush",
+      "Rose Step",
+      "Zero Hand",
+      "No se nombra como técnica formal"
+    ],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 27,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué condición impone Kurapika al usar Chain Jail contra enemigos no pertenecientes a la Araña?",
+    "opciones": [
+      "Pierde su Nen permanentemente",
+      "Muere si la usa en otros",
+      "Sus cadenas se rompen",
+      "Emperor Time se agota"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 28,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué habilidad específica usa Knuckle para fijar una deuda de aura al oponente?",
+    "opciones": [
+      "Hawk's Loan",
+      "Amortiguador Nen",
+      "Potclean",
+      "Interest Trap"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 29,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué significa que Neferpitou haya alcanzado el nivel de “Doctor Blythe”?",
+    "opciones": [
+      "Modo de combate",
+      "Habilidad médica de manipulación quirúrgica",
+      "Aura de camuflaje",
+      "Telepatía"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 30,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué efecto tiene la bomba “Poor Man’s Rose” en la narrativa?",
+    "opciones": [
+      "No es relevante",
+      "Es una trampa menor",
+      "Envenena con radiación persistente",
+      "Solo produce humo"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 31,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el mayordomo joven de los Zoldyck que ayuda a Gon y Killua?",
+    "opciones": [
+      "Tsubone",
+      "Gotoh",
+      "Canary",
+      "Amane"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 32,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿De qué ciudad provienen muchos miembros de la Araña Fantasma?",
+    "opciones": [
+      "Yorknew",
+      "Meteor City",
+      "Zaban City",
+      "NGL"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 33,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el líder de la Araña Fantasma?",
+    "opciones": [
+      "Uvogin",
+      "Chrollo Lucilfer",
+      "Feitan",
+      "Phinks"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 34,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién derrota a Uvogin en Yorknew?",
+    "opciones": [
+      "Gon",
+      "Killua",
+      "Kurapika",
+      "Leorio"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 35,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Con un balon de qué deporte juegan Gon y Killua con Netero?",
+    "opciones": [
+      "Fútbol",
+      "Baloncesto",
+      "Voleibol",
+      "Tenis"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 36,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama la carta de misión final de Greed Island que buscan?",
+    "opciones": [
+      "Wild Luck Alexandrite",
+      "Patch of Shore",
+      "Blue Planet",
+      "Accompany"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 37,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica usa Hisoka para camuflar cortes o superficies?",
+    "opciones": [
+      "Textura engañosa",
+      "Truco suave",
+      "Piel de papel",
+      "Carne falsa"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 38,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es la función de Gyo en el uso de Nen?",
+    "opciones": [
+      "Ocultar el aura",
+      "Concentrar el aura en un punto",
+      "Expandir el aura",
+      "Cortar el aura enemiga"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 39,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué tipo de usuario de Nen es Gon principalmente?",
+    "opciones": [
+      "Refuerzo",
+      "Transformación",
+      "Emisión",
+      "Especialista"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 40,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cuál es el propósito de “En” en usuarios avanzados?",
+    "opciones": [
+      "Crear un campo sensorial de aura",
+      "Aumentar fuerza bruta",
+      "Romper barreras",
+      "Curar heridas"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 41,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué condición debe cumplir Chrollo para activar habilidades robadas desde su libro?",
+    "opciones": [
+      "Cantar el nombre",
+      "Sostener el libro abierto y cumplir requisitos del usuario original",
+      "Usar Zetsu",
+      "Tocar al objetivo"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 42,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo sobreviven Gon y Killua a los dardos envenenados de Rammot?",
+    "opciones": [
+      "Zetsu completo",
+      "Aura de refuerzo y control del miedo",
+      "Antídoto de Morel",
+      "Intercambio de sangre"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 43,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué rasgo distingue el “Ko” en combate Nen?",
+    "opciones": [
+      "Oculta el aura",
+      "Concentración total en un golpe, descuidando defensa",
+      "Atrae aura enemiga",
+      "Duplica velocidad"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 44,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica de Feitan que invoca una armadura y un sol abrasador?",
+    "opciones": [
+      "Pain Packer: Rising Sun",
+      "Sun Eater",
+      "Hell Armor",
+      "Burning Judge"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 45,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué carta permite teletransportarse a un jugador objetivo en Greed Island?",
+    "opciones": [
+      "Return",
+      "Accompany",
+      "Trace",
+      "Contact"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 46,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué miembro del grupo principal viste traje y gafas y es mayor que los demás?",
+    "opciones": [
+      "Gon",
+      "Killua",
+      "Kurapika",
+      "Leorio"
+    ],
+    "indice_correcto": 3
+  },
+  {
+    "idx": 47,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama el hermano de Killua que manipula agujas?",
+    "opciones": [
+      "Illumi",
+      "Milluki",
+      "Maha",
+      "Kalluto"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 48,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué lugar sirve como gigantesco rascacielos de combates?",
+    "opciones": [
+      "Heavens Arena",
+      "Yorknew Stadium",
+      "Battle City",
+      "Arena Tower"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 49,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué carta representa a Hisoka en su estética?",
+    "opciones": [
+      "Trébol",
+      "Joker",
+      "Diamante",
+      "Pica"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 50,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué simboliza la técnica máxima de Netero?",
+    "opciones": [
+      "Dragón",
+      "Buda y compasión",
+      "Fénix",
+      "Tigre"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 51,
+    "score": 1,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se llama la técnica de Morel que crea figuras de humo?",
+    "opciones": [
+      "Deep Purple",
+      "Gray Mirage",
+      "Hazy Guard",
+      "Fog Army"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 52,
+    "score": 1,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué habilidad posee Knov relacionada con puertas dimensionales?",
+    "opciones": [
+      "Room",
+      "Hideout",
+      "4-D Apartment",
+      "Portal Step"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 53,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué carta de Greed Island permite registrar la posición de un jugador?",
+    "opciones": [
+      "Contact",
+      "Trace",
+      "Location",
+      "Follow"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 54,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué miembro de la Araña usa una aspiradora como arma Nen?",
+    "opciones": [
+      "Shizuku",
+      "Machi",
+      "Pakunoda",
+      "Kortopi"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 55,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué significa “In” en técnicas de Nen?",
+    "opciones": [
+      "Ocultar el aura a simple vista",
+      "Amplificar aura",
+      "Proteger cuerpo",
+      "Transmitir aura a otros"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 56,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cuál de la guardia real posee mayor capacidad de curación improvisada?",
+    "opciones": [
+      "Neferpitou",
+      "Shaiapouf",
+      "Menthuthuyoupi",
+      "Zazan"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 57,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué ocurre si la “deuda” de APR supera el aura total del objetivo?",
+    "opciones": [
+      "Disipa el aura enemiga",
+      "Bloquea el Nen del objetivo",
+      "Duplica el daño recibido",
+      "Transfiere el aura a Knuckle"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 58,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué condición impone Killua para liberar a Alluka/Nanika con seguridad?",
+    "opciones": [
+      "Tres deseos sin costo",
+      "Peticiones con reglas estrictas evitando prohibiciones",
+      "Usar En protector",
+      "Sellar a Nanika"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 59,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué implica el “Emperor Time” respecto a la categoría de Nen de Kurapika?",
+    "opciones": [
+      "Cambia a Emisión",
+      "Permite 100% de afinidad en todas las categorías mientras esté activo",
+      "Duplica Refuerzo",
+      "Convierte su Nen en curativo"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 60,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo contrarresta Morel el En de Neferpitou en el palacio?",
+    "opciones": [
+      "Con humo sólido In",
+      "Con ruido ensordecedor",
+      "Con señuelos humanos",
+      "No lo logra"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 61,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la ciudad donde ocurre la subasta masiva en el arco de Yorknew?",
+    "opciones": [
+      "Yorknew City",
+      "Meteor City",
+      "Zaban City",
+      "Suzu City"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 62,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién es el padre de Killua?",
+    "opciones": [
+      "Zeno",
+      "Silva",
+      "Maha",
+      "Illumi"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 63,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué recurso clave utiliza Netero en su técnica de las cien manos?",
+    "opciones": [
+      "Mudras/posturas de manos",
+      "Espadas",
+      "Pistolas",
+      "Cadenas"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 64,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué relación une a Kurapika con los Ojos Escarlata?",
+    "opciones": [
+      "Son un mito",
+      "Son el tesoro de su clan Kurta",
+      "Son de los Zoldyck",
+      "Se heredan por médicos"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 65,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Con quién forma equipo Gon en Greed Island para avanzar más rápido?",
+    "opciones": [
+      "Razor",
+      "Bisky",
+      "Genthru",
+      "Goreinu"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 66,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se llama el villano “Bomber” que explota a jugadores en Greed Island?",
+    "opciones": [
+      "Genthru",
+      "Goreinu",
+      "Razor",
+      "List"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 67,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué peculiaridad tiene la apariencia de Bisky respecto a su fuerza real?",
+    "opciones": [
+      "Hilos ocultos",
+      "Oculta su forma musculosa real tras una apariencia infantil",
+      "No usa Nen",
+      "Siempre está en Zetsu"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 68,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué miembro de la guardia real posee alas y manipulación delicada?",
+    "opciones": [
+      "Youpi",
+      "Pitou",
+      "Pouf",
+      "Hagya"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 69,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Cómo se mide el progreso en Greed Island?",
+    "opciones": [
+      "Con logros",
+      "Con cartas en el Libro",
+      "Con niveles",
+      "Con monedas"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 70,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica de Killua usa electricidad como base?",
+    "opciones": [
+      "Godspeed",
+      "Thunder Palm",
+      "Lightning Step",
+      "Spark Body"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 71,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué riesgo tiene el “Bookmark” de Chrollo al alternar habilidades?",
+    "opciones": [
+      "Reduce defensa",
+      "Debe mantener marcador y libro, cumpliendo requisitos",
+      "Consume aura fatal",
+      "Solo de noche"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 72,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué evento activa la metamorfosis extrema de Gon contra Pitou?",
+    "opciones": [
+      "Muerte de Kite",
+      "Pérdida de Killua",
+      "Fracaso con Komugi",
+      "Presión de Netero"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 73,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo coloca Knuckle APR en Youpi?",
+    "opciones": [
+      "Golpe directo en Ko",
+      "Contacto suficiente durante intercambio",
+      "Señuelos de Morel",
+      "Ataque con In"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 74,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué carta quiere Gon al final de Greed Island para viajar?",
+    "opciones": [
+      "Accompany",
+      "Patch of Shore",
+      "Pale Blue Planet",
+      "Blue Planet"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 75,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué implica el plan de Morel y Knov para invadir el palacio?",
+    "opciones": [
+      "Ataque frontal",
+      "Infiltración por portales y humo",
+      "Negociación",
+      "Explosivos"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 76,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Cómo se llama la niña con poderes peculiares relacionada con Killua?",
+    "opciones": [
+      "Bisky",
+      "Alluka",
+      "Palm",
+      "Komugi"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 77,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué condición gana Killua para proteger a Gon respecto a Nanika?",
+    "opciones": [
+      "Un deseo semanal",
+      "Hacer peticiones sin costo si es para proteger a Gon",
+      "Sello de Nen",
+      "Inmortalidad"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 78,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué instrumento utiliza Melody para percibir el aura?",
+    "opciones": [
+      "Violín",
+      "Flauta",
+      "Lira",
+      "Arpa"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 79,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién derrota a Kite?",
+    "opciones": [
+      "Pitou",
+      "Meruem",
+      "Pouf",
+      "Youpi"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 80,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿En qué juego es Razor un maestro de desafíos?",
+    "opciones": [
+      "Heavens Arena",
+      "Greed Island",
+      "Battle Boat",
+      "Grid Island"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 81,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué dúo de técnicas enseña Wing a Gon sobre recubrimiento de objetos?",
+    "opciones": [
+      "En y Ren",
+      "Gyo y Shu",
+      "Ko y Ken",
+      "Ten y Zetsu"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 82,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué tipo de Nen es Kurapika fuera de Emperor Time?",
+    "opciones": [
+      "Refuerzo",
+      "Emisión",
+      "Materialización",
+      "Manipulación"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 83,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué poder muestra Palm con su transformación en el palacio?",
+    "opciones": [
+      "Invisibilidad",
+      "Sensado/espionaje",
+      "Curación",
+      "Teletransporte"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 84,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué prueba culinaria reprueba Menchi inicialmente?",
+    "opciones": [
+      "Sushi",
+      "Huevos de águila",
+      "Cerdo del pantano",
+      "Sashimi raro"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 85,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué regla de Bisky obliga a Gon durante entrenamiento con piedras?",
+    "opciones": [
+      "Usar guantes In",
+      "No usar Nen; trabajar ritmo/peso",
+      "Golpear 10,000 veces",
+      "Correr 100 km"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 86,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué enseña el partido de pelota contra Razor a Gon y equipo?",
+    "opciones": [
+      "Fuerza bruta",
+      "Trabajo en equipo, timing y control de aura proyectada",
+      "Resistencia",
+      "Lectura de mentes"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 87,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué implican Condición y Juramento en Nen?",
+    "opciones": [
+      "Debilitan",
+      "Fortalecen a cambio de restricciones",
+      "Cambian categoría",
+      "Evitan Ko"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 88,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo evita Killua la manipulación de Illumi?",
+    "opciones": [
+      "Antídoto",
+      "Saca la aguja y controla su voluntad",
+      "Sellado",
+      "No la evita"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 89,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Qué significa el reconocimiento de Komugi por Meruem tras recuperarse?",
+    "opciones": [
+      "Amnesia total",
+      "Memoria restaurada por vínculo",
+      "Control mental",
+      "Imitación Nen"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 90,
+    "score": 2,
+    "dificultad": "dificil",
+    "pregunta": "¿Cómo se genera el interés en APR?",
+    "opciones": [
+      "Solo si el rival ataca",
+      "Por intervalos temporales acumulativos",
+      "Se reinicia cada golpe",
+      "Depende de categoría"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 91,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Quién resulta electo presidente tras la elección?",
+    "opciones": [
+      "Pariston Hill",
+      "Cheadle",
+      "Leorio",
+      "Ging"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 92,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué prueba física destaca al inicio del examen?",
+    "opciones": [
+      "Resistencia en carrera",
+      "Levantamiento",
+      "Nado",
+      "Escalada"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 93,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué juego domina Komugi frente a Meruem?",
+    "opciones": [
+      "Go",
+      "Gungi",
+      "Shogi",
+      "Mahjong"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 94,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿A quién admira Gon por salvar a la zorra-oso?",
+    "opciones": [
+      "Kite",
+      "Bisky",
+      "Zeno",
+      "Ponzu"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 95,
+    "score": 0,
+    "dificultad": "facil",
+    "pregunta": "¿Qué reciben al aprobar el examen de cazador?",
+    "opciones": [
+      "Tarjeta de Cazador",
+      "Anillo GI",
+      "Medalla",
+      "Licencia Nen"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 96,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué hace Pakunoda con su Nen?",
+    "opciones": [
+      "Controla marionetas",
+      "Lee/compartir recuerdos con balas de memoria",
+      "Duplica objetos",
+      "Hilos curativos"
+    ],
+    "indice_correcto": 1
+  },
+  {
+    "idx": 97,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué técnica usa Leorio para golpear a Ging a distancia?",
+    "opciones": [
+      "Emisión simple",
+      "Teleport Punch",
+      "Remote Punch",
+      "Ko extendido"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 98,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué implica el En masivo de Meruem?",
+    "opciones": [
+      "Ataque",
+      "Barrera",
+      "Detección y control total del entorno",
+      "Curación"
+    ],
+    "indice_correcto": 2
+  },
+  {
+    "idx": 99,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Qué es Shu según Wing?",
+    "opciones": [
+      "Reforzar objetos cubriéndolos con aura",
+      "Ocultar aura",
+      "Crear clones",
+      "Rayos"
+    ],
+    "indice_correcto": 0
+  },
+  {
+    "idx": 100,
+    "score": 1,
+    "dificultad": "media",
+    "pregunta": "¿Quién puede copiar/crear objetos en la Araña?",
+    "opciones": [
+      "Kortopi",
+      "Shalnark",
+      "Phinks",
+      "Bonolenov"
+    ],
+    "indice_correcto": 0
+  }
+]
